@@ -1,0 +1,168 @@
+01.13 17:49
+Create a complete VIP Task Reward Web App named "EfficientMall".
+
+APP TYPE:
+VIP-based task & reward earning platform
+
+CURRENCY:
+BDT (৳ Bangladeshi Taka)
+
+----------------------------------
+USER FEATURES
+----------------------------------
+
+1. Authentication
+- User Register (Phone/Email + Password)
+- Login / Logout
+- Forgot Password
+
+2. Home Dashboard
+- Show total balance (BDT)
+- Show withdrawable balance
+- Active VIP level
+- Daily profit
+- Notice / announcement section
+
+3. VIP Page
+- Show VIP levels from VIP 1 to VIP 11
+- Each VIP card shows:
+  - VIP Level
+  - Price (BDT)
+  - Daily tasks
+  - Daily profit (BDT)
+  - Total profit (BDT)
+- User can unlock VIP if balance is sufficient
+- Only one VIP active at a time
+- VIP validity: fixed days (example: 200 days)
+- VIP upgrade history
+
+VIP DATA (BDT):
+VIP 1  - ৳1,000  | Daily profit ৳200
+VIP 2  - ৳5,000  | Daily profit ৳1,100
+VIP 3  - ৳15,000 | Daily profit ৳3,500
+VIP 4  - ৳30,000 | Daily profit ৳7,500
+VIP 5  - ৳60,000 | Daily profit ৳15,500
+VIP 6  - ৳120,000| Daily profit ৳33,000
+VIP 7  - ৳240,000| Daily profit ৳70,000
+VIP 8  - ৳480,000| Daily profit ৳160,000
+VIP 9  - ৳960,000| Daily profit ৳380,000
+VIP 10 - ৳1,800,000| Daily profit ৳800,000
+VIP 11 - ৳3,500,000| Daily profit ৳1,500,000
+
+4. Task Page
+- Daily task list based on VIP
+- Task can be completed once per day
+- After completion profit added to balance
+- 24-hour cooldown timer (server based)
+
+5. Wallet Page
+- Deposit BDT (Manual / Admin approval)
+- Withdraw BDT
+- Minimum withdraw limit
+- Withdraw request status
+- Transaction history
+
+6. Referral / Team Page
+- Unique referral link
+- Level 1 commission: 10%
+- Level 2 commission: 5%
+- Commission from VIP purchase
+- Team income summary
+
+7. Profile Page
+- User info
+- Change password
+- Withdraw PIN
+- Logout
+
+----------------------------------
+ADMIN PANEL
+----------------------------------
+
+Admin can:
+- Login securely
+- View all users
+- Block / unblock users
+- Edit user balance
+- Approve deposits
+- Approve / reject withdrawals
+- Manage VIP plans
+- View VIP purchases
+- View daily task logs
+- Send announcements
+- View referral structure
+- Full transaction logs
+
+----------------------------------
+BACKEND REQUIREMENTS
+----------------------------------
+
+- Secure authentication
+- Password hashing
+- Balance validation
+- Prevent multiple task completion per day
+- VIP expiry check
+- Server-side profit calculation
+- Admin approval system
+
+----------------------------------
+DATABASE STRUCTURE
+----------------------------------
+
+Users:
+- id
+- username
+- phone/email
+- password
+- balance
+- withdraw_balance
+- active_vip
+- vip_expiry
+- referrer_id
+- created_at
+
+VIP Orders:
+- user_id
+- vip_level
+- price_bdt
+- start_date
+- end_date
+
+Tasks:
+- user_id
+- date
+- profit_bdt
+- status
+
+Transactions:
+- user_id
+- type (deposit, withdraw, profit, commission)
+- amount_bdt
+- status
+- date
+
+----------------------------------
+DESIGN
+----------------------------------
+
+- Mobile-first responsive UI
+- Clean VIP card design
+- Bottom navigation
+- Bangla-friendly numbers
+- Fast loading
+
+----------------------------------
+SECURITY
+----------------------------------
+
+- JWT or Session authentication
+- Withdraw PIN
+- Admin role protection
+- Anti duplicate account
+- Activity logs
+
+----------------------------------
+FINAL GOAL
+----------------------------------
+
+Build a fully functional, production-ready VIP Task Reward web app using BDT currency with admin control, secure wallet system, and daily profit logic.
